@@ -1,0 +1,25 @@
+MapReduce é um modelo de programação para processamento de grandes volumes de dados
+em clusters distribuídos. Foi desenvolvido pelo Google e publicado em 2004.
+
+O modelo consiste em duas funções principais: Map e Reduce.
+A função Map processa pares chave-valor de entrada e produz pares chave-valor intermediários.
+A função Reduce mescla todos os valores intermediários associados à mesma chave intermediária.
+
+Esta abordagem permite processar petabytes de dados em milhares de máquinas.
+O Apache Hadoop implementou o MapReduce como software livre amplamente utilizado.
+Empresas como Yahoo, Facebook e Amazon utilizam variantes do MapReduce em produção.
+
+O modelo simplifica o processamento paralelo abstraindo os detalhes de distribuição.
+Tolerância a falhas é integrada: tarefas com falha são automaticamente reexecutadas.
+
+Computação distribuída é um campo que estuda sistemas compostos por múltiplos computadores.
+Um sistema distribuído coordena ações entre nós para resolver problemas complexos.
+Consistência, disponibilidade e tolerância a partições são descritas pelo Teorema CAP.
+
+O algoritmo de consenso Paxos garante que nós distribuídos concordem com um único valor.
+Raft é uma alternativa ao Paxos projetada para ser mais compreensível e implementável.
+Microserviços é uma arquitetura onde aplicações são construídas como serviços independentes.
+
+Amazon Web Services foi lançado em 2006 e é o provedor de nuvem líder de mercado.
+Serviços como SQS, DynamoDB, S3 e EC2 formam a base da computação em nuvem moderna.
+Lambda permite execução de código sem gerenciar servidores, no modelo serverless.

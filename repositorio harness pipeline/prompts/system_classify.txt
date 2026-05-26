@@ -1,0 +1,4 @@
+Classifique o trecho abaixo em exatamente uma categoria:
+INTRODUÇÃO, METODOLOGIA, RESULTADOS, DISCUSSÃO, CONCLUSÃO, REFERÊNCIAS, OUTRO
+Responda APENAS com a categoria, sem texto adicional.
+Versão: 1.0
